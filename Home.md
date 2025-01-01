@@ -2,8 +2,6 @@
 
 This Wiki provides a comprehensive guide to setting up, using, and troubleshooting the **Grasshopper-based system for controlling UR10 collaborative robots** for metal polishing tasks. Whether you're a beginner or an experienced user, you'll find the resources you need to make the most of this project.
 
----
-
 ## Documentation Overview
 This Wiki is organized into the following sections:
 
