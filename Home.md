@@ -7,6 +7,8 @@ This Wiki provides a comprehensive guide to setting up, using, and troubleshooti
 ## About the Project
 This project explores how Grasshopper can be used to communicate with the **Universal Robots UR10** collaborative robot for various metal polishing tasks. These tasks range from **standard finishing** to handling **complex metal pieces mounted at various angles**. The system leverages Grasshopper's parametric design capabilities and integrates advanced plugins to achieve precise control and high-quality results.
 
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticMotion.gif" alt="Alt Text" width="500">
+
 ---
 
 ## Key Features
