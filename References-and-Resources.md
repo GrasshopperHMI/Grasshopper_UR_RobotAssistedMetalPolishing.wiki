@@ -1,13 +1,18 @@
 # References and Resources
 
 ## Documentation
-- Rhino and Grasshopper: [Rhino Documentation](https://www.rhino3d.com/documentation/)
-- Robot: [Robot](https://github.com/visose/Robots/wiki)
-- Universal Robot: [Documentation](https://www.universal-robots.com/download/?query=)
+| Item | Link |
+|------------------|------------------|
+| Rhino and Grasshopper | [Rhino Documentation](https://www.rhino3d.com/documentation/) |
+| Robot | [Robot Plugins](https://github.com/visose/Robots/wiki) |
+| Universal Robot | [Documentation](https://www.universal-robots.com/download/?query=) |
+
 
 ## Tutorials
-- UR Offline Simulator: [YouTube Tutorial](https://www.youtube.com/watch?v=oJGPTRlTMPM)
-- Robot plugin: [Youtube Tutorial](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-&index=1)
+| Item | Link |
+|------------------|------------------|
+| UR Offline Simulator | [YouTube Tutorial](https://www.youtube.com/watch?v=oJGPTRlTMPM) |
+| Robot plugin | [Youtube Tutorial](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-&index=1) |
 
 ## Relevant Research Papers
 1. J. Zhu and H. Hu. (2022). "Real-time human–robot collaboration: A survey," Robotics and Computer-Integrated Manufacturing, 73, 102234. https://doi.org/10.1016/j.rcim.2021.102234.
