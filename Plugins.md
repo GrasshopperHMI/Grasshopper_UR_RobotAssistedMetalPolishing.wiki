@@ -11,7 +11,7 @@ To enable seamless communication between Grasshopper and Universal Robots (UR), 
 
 ---
 
-### Plugin Configuration
+#### Plugin Configuration
 To ensure proper functionality:
 1. Download the plugins and place them in Grasshopper's `Libraries` folder.
 2. Restart Rhino to load the plugins successfully.  
