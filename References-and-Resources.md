@@ -1,5 +1,3 @@
-# References and Resources
-
 ## Documentation
 | Item | Link |
 |------------------|------------------|
