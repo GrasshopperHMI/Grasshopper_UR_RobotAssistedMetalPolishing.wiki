@@ -23,6 +23,11 @@
 - **Problem:** Unable to communicate or send commands to the physical robot.  
 - **Solution:**  
   - Verify that both the physical robot and workstation are on the same network. Use the `ping` command in Command Prompt to test the connection.
+  <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PlugingIssue_Ping01.png" alt="Select UR10" title="Select UR10" width="500">
+
+  <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PlugingIssue_Ping02.png" alt="Select UR10" title="Select UR10" width="500">
+
+
 
 - **Alternative Solution:**  
   - Connect the physical robot and workstation directly via an Ethernet cable.  
