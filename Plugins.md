@@ -1,8 +1,8 @@
-## 1. **Robot**
+## **Robot**
 - **Purpose:** Facilitates communication between Grasshopper and Universal Robots (UR), enabling control and simulation.  
 - **Download:** [Robot Plugin](https://github.com/visose/Robots/releases)  
 
-## 2. **Generation**
+## **Generation**
 - **Purpose:** Provides tools for animations and various robotic fabrication purposes.  
 - **Download:** [Generation Plugin](https://www.food4rhino.com/en/app/generation)
 
