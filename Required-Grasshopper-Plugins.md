@@ -8,6 +8,8 @@ To enable seamless communication between Grasshopper and Universal Robots (UR), 
 - **Purpose:** Provides tools for animations and various robotic fabrication purposes.  
 - **Download:** [Generation Plugin](https://www.food4rhino.com/en/app/generation)
 
+---
+
 ### Plugin Configuration
 To ensure proper functionality:
 1. Download the plugins and place them in Grasshopper's `Libraries` folder.
