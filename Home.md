@@ -22,15 +22,5 @@ This Wiki is organized into the following sections:
 
 ---
 
-## Acknowledgments
-This project would not have been possible without the support of the **open-source communities** behind Grasshopper, Rhino, and other tools that made this project possible.
-
----
-
-## Licensing
-This project is released under the **GNU General Public License Version 3 (GPLv3)**.
-
----
-
 ## Get Started
 To begin, visit the [**Setup and Installation**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/01_Setup-and-Installation) page to configure your system and start polishing!
