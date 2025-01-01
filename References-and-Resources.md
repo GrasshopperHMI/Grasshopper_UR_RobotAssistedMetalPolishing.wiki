@@ -12,6 +12,7 @@
 | UR Offline Simulator | [YouTube Tutorial](https://www.youtube.com/watch?v=oJGPTRlTMPM) |
 | Robot plugin | [Youtube Tutorial](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-&index=1) |
 
+
 ## Relevant Research Papers
 1. J. Zhu and H. Hu. (2022). "Real-time human–robot collaboration: A survey," Robotics and Computer-Integrated Manufacturing, 73, 102234. https://doi.org/10.1016/j.rcim.2021.102234.
 2. B. Balci, J. Roberts, J. Donovan, and P. Corke. (2023). "Force Controlled Robotic Surface Finishing with Variable Tool Centre Point (TCP)," 2023 IEEE 19th International Conference on Automation Science and Engineering (CASE), Auckland, New Zealand, pp. 1–6. https://doi.org/10.1109/CASE56687.2023.10260672.
