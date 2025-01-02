@@ -34,3 +34,7 @@ The document (Wiki and Grasshopper definition) includes details comments, annota
        - The robots from the library should appear in a value list connected to a `Load robot system` component.
 
 3. For more detailed information on the Robots plug-in, I would recommend this great [YouTube playlist](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-) from  [@robin-gdwl](https://github.com/robin-gdwl).
+
+### Hardware Requirements
+1. Universal Robot, UR10 (as example).
+2. Robotiq Sanding Kit.
