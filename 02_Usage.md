@@ -3,5 +3,11 @@ The following section illustrates several best practices that I would strongly r
 
 1. Open the grasshopper file in "locked" mode, as this would temporarily disable the computational function. Some computational demanding script can crash Rhino and Grasshopper.
 
-<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticErrorVisualisation.gif" alt="Alt Text" width="450">
+## Visualisation
+Several visualisation techniques have been embedded within the script to help users to easily understand when the robotic arm is encountering any issue.
+
+1. Universal robot had a limitation with how much information can be transmitted at once. The maximum limit is 2000 targets, however there are alternative solution to bypass this issue. The system purposefully designed to alert users when their adjustment has resulted in this. 
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticMoreThan2000Targets.gif" alt="Alt Text" width="650">
+
+2. 
 
