@@ -7,6 +7,25 @@ Welcome to the Grasshopper_UR_RobotAssistedMetalPolishing wiki!
 - Rhinoceros 3D
 - Grasshopper
 
+## Connecting to the Robot
+
+> Begin by powering on and starting the robott.
+
+1. Once the robot is fully powered on, connect an ethernet cable from your computer to the ethernet port in the robot's control box.
+
+2. Set up a LAN with a [static IP address](https://pureinfotech.com/set-static-ip-address-windows-10/) on the same network as the UR robot.
+
+    -  Here is [how to find](https://robodk.com/doc/en/Robots-Universal-Robots.html#UR-IP) the robot's IP address.
+
+3. Do a [`ping` test](https://www.hellotech.com/guide/for/how-to-do-a-ping-test-windows-10) to check your connectivity.
+
+> `Windows Users`: if the ping test fails, your firewall is likely blocking incoming and/or outgoing connections. See troubleshouting tips [here](https://windowsreport.com/windows-10-unable-to-ping-other-computers/#:~:text=What%20can%20I%20do%20if%20I%20can%E2%80%99t%20ping%20other%20computers%20in%20Windows%2010%3F).
+
+4. Once you get a response from the `ping`, you are ready to send a program to the robot.
+
+5. When you are ready to receive a program from Grasshopper, put the robot into [`Remote` mode](https://robodk.com/doc/en/Robots-Universal-Robots-How-enable-Remote-Control-URe.html).
+
+
 ## Environment
 - The environment file should contain the following items
   - Robot Workcell
