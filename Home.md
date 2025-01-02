@@ -28,9 +28,9 @@ The document (Wiki and Grasshopper definition) includes details comments, annota
 1. Download a trial version of [Rhino 7](https://www.rhino3d.com/download/).
 2. Install the [Robots for Grasshopper](https://github.com/visose/Robots) plug-in by following [these](https://github.com/visose/Robots#install) instructions:
 
-  - Install in Rhino using the `_PackageManager` command, search for `Robots`.
-  - Restart Rhino and open Grasshopper. There should be a new tab in Grasshopper named Robots.
-  - Install a robot library by clicking on the `Libraries` button of a `Load robot system` component.
-    - The robots from the library should appear in a value list connected to a `Load robot system` component.
+     - Install in Rhino using the `_PackageManager` command, search for `Robots`.
+     - Restart Rhino and open Grasshopper. There should be a new tab in Grasshopper named Robots.
+     - Install a robot library by clicking on the `Libraries` button of a `Load robot system` component.
+       - The robots from the library should appear in a value list connected to a `Load robot system` component.
 
 3. For more detailed information on the Robots plug-in, I would recommend this great [YouTube playlist](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-) from  [@robin-gdwl](https://github.com/robin-gdwl).
