@@ -44,8 +44,5 @@ The cobot and your workstation are not connected to the same network.
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PlugingIssue_Ping02.png" alt="Ping Successful" title="Ping Successful" width="500">
 
 ### **Alternative Solution:**
-- **Direct Ethernet Connection:**  
-  Connect the cobot and workstation directly using an Ethernet cable.
-
-- **Static IP Configuration:**  
-  Use the robot's teach pendant to set a static IP address.
+1. Connect the cobot and workstation directly using an Ethernet cable.
+2. Use the robot's teach pendant to set a static IP address.
