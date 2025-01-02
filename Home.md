@@ -25,7 +25,7 @@ This Wiki is organized into the following sections:
 The document (Wiki and Grasshopper definition) includes details comments, annotations to help you understand and customise the Grasshopper definition for your specific needs. These scripts were tested using a UR10 cobotic arm. 
 
 ### Software Requirements
-1. Download a trial version of [Rhino 7](https://www.rhino3d.com/download/).
+1. Download a trial version of [Rhino 8](https://www.rhino3d.com/download/).
 2. Install the [Robots for Grasshopper](https://github.com/visose/Robots) plug-in by following [these](https://github.com/visose/Robots#install) instructions:
 
      - Install in Rhino using the `_PackageManager` command, search for `Robots`.
