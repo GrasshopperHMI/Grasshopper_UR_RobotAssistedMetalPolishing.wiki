@@ -1,4 +1,6 @@
 ## Documentation
+This workflow would not have been possible without the contributions of the following software developers. Throughout my journey, I found the following documentation particularly helpful.
+
 | Item | Link |
 |------------------|------------------|
 | Rhino and Grasshopper | [Rhino Documentation](https://www.rhino3d.com/documentation/) |
@@ -7,6 +9,8 @@
 
 
 ## Tutorials
+The following tutorials may help you navigate the workflow and setup process effectively.
+
 | Item | Link |
 |------------------|------------------|
 | UR Offline Simulator | [YouTube Tutorial](https://www.youtube.com/watch?v=oJGPTRlTMPM) |
