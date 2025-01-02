@@ -37,4 +37,4 @@ The document (Wiki and Grasshopper definition) includes details comments, annota
 
 ### Hardware Requirements
 1. Universal Robot, UR10 (as example).
-2. Robotiq Sanding Kit.
+2. [Robotiq Sanding Kit](https://robotiq.com/products/sanding-kit)
