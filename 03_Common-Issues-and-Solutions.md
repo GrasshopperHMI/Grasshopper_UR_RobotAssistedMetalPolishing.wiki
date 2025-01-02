@@ -1,8 +1,8 @@
 ## Plugins
-### **Problem:**
+**Problem:**
 Unable to install plugins on the workstation.
 
-### **Solution:**
+**Solution:**
 1. **Right-click the downloaded ZIP file to access its properties.**  
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PluginIssue_HowTo.png" alt="Access File Properties" title="Access File Properties" width="300">
 
@@ -10,10 +10,10 @@ Unable to install plugins on the workstation.
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PluginIssue_HowTo_01.png" alt="Unblock File" title="Unblock File" width="300">
 
 ## Robot Mesh
-### **Problem:**
+**Problem:**
 The robot input appears as "missing."
 
-### **Solution:**
+**Solution:**
 1. **Open the 'Libraries' tab in the application.**  
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_MissingIssue_HowTo_01.png" alt="Libraries Tab" title="Libraries Tab" width="300">
 
@@ -27,13 +27,13 @@ The robot input appears as "missing."
 
 
 ## Communication Channel
-### **Problem:**
+**Problem:**
 Unable to communicate or send commands to the physical robot.
 
-### **Potential Cause:**
+**Potential Cause:**
 The cobot and your workstation are not connected to the same network.
 
-### **Troubleshooting Procedure:**
+**Troubleshooting Procedure:**
 1. **Use the `ping` command to test connectivity:**
    - Open Command Prompt by typing "command prompt" in the search bar.
    - Enter the `ping` command followed by the cobot's IP address.  
@@ -43,6 +43,6 @@ The cobot and your workstation are not connected to the same network.
    - If the ping is successful, the cobot and workstation are on the same network.  
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_PlugingIssue_Ping02.png" alt="Ping Successful" title="Ping Successful" width="500">
 
-### **Alternative Solution:**
+**Alternative Solution:**
 1. Connect the cobot and workstation directly using an Ethernet cable.
 2. Use the robot's teach pendant to set a static IP address.
