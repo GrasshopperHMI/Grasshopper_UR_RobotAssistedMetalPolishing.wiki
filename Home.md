@@ -1,6 +1,6 @@
 # Welcome to the Wiki!
 
-This Wiki provides a comprehensive guide to setting up, using, and troubleshooting the **Grasshopper-based system for controlling UR10 collaborative robots** for metal polishing tasks. Whether you're a beginner or an experienced user, you'll find the resources you need to make the most of this project.
+This Wiki provides a comprehensive guide to setting up and using the Grasshopper definitions designed for metal polishing tasks with collaborative robot, specifically using Universal Robot (UR). This research project aims to offer a comprehensive documentation for architectural robotic applications. 
 
 ## Documentation Overview
 This Wiki is organized into the following sections:
@@ -22,12 +22,15 @@ This Wiki is organized into the following sections:
 
 ## Getting Started
 
+The document (Wiki and Grasshopper definition) includes details comments, annotations to help you understand and customise the Grasshopper definition for your specific needs. These scripts were tested using a UR10 cobotic arm. 
+
+### Software Requirements
 1. Download a trial version of [Rhino 7](https://www.rhino3d.com/download/).
 2. Install the [Robots for Grasshopper](https://github.com/visose/Robots) plug-in by following [these](https://github.com/visose/Robots#install) instructions:
 
-  - Install in Rhino 7 using the `_PackageManager` command, search for `Robots`.
+  - Install in Rhino using the `_PackageManager` command, search for `Robots`.
   - Restart Rhino and open Grasshopper. There should be a new tab in Grasshopper named Robots.
   - Install a robot library by clicking on the `Libraries` button of a `Load robot system` component.
     - The robots from the library should appear in a value list connected to a `Load robot system` component.
 
-3. For more detailed information on the Robots plug-in, I recommend this great [YouTube playlist](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-) from  [@robin-gdwl](https://github.com/robin-gdwl).
+3. For more detailed information on the Robots plug-in, I would recommend this great [YouTube playlist](https://www.youtube.com/watch?v=vAe47zN-d48&list=PLqtxhH1qb3Mw5A_YbvHDfrq4DNNfLtcW-) from  [@robin-gdwl](https://github.com/robin-gdwl).
