@@ -8,7 +8,7 @@ This Wiki is organized into the following sections:
 1. [**Setup and Installation**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/01_Setup-and-Installation)  
    Step-by-step instructions for installing the required software, configuring your UR10, and connecting it to Grasshopper.
 
-2. [**Usage Instruction**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/02_Usage-Instruction)  
+2. [**Usage Instructions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/02_Usage-Instructions)  
    Tutorials and guides for navigating the Grasshopper environment.
 
 3. [**Script Overview**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/03_Script-Overview) 
