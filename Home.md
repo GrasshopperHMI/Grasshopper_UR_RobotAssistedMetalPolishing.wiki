@@ -11,7 +11,8 @@ This Wiki is organized into the following sections:
 2. [**Usage Instructions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/02_Usage-Instructions)  
    Tutorials and guides for navigating the Grasshopper environment.
 
-3. [**Script Overview**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/03_Script-Overview) 
+3. [**Script Overview**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/03_Script-Overview)
+
    Explanation of the different Grasshopper scripts and their specific purposes 
 
 4. [**Common Issues and Solutions**](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/wiki/04_Common-Issues-and-Solutions)  
