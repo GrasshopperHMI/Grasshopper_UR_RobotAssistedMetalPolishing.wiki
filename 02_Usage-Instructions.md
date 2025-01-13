@@ -39,7 +39,11 @@ Always lock the Grasshopper solver before opening any Grasshopper file to preven
 3. Under the `Solver` tab, check the option for Disable Solver on Open.
 
 **Solution B**
-1. Press `Ctrl+Shift+Q` to manually lock the solver before opening a file.
+1. Open Grasshopper.
+2. Right click on the canvas.
+3. Select `Lock Solver` option before open the Grasshopper definition.
+
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_BestPractice.png" alt="Solver" width="500"/>
 
 This ensures a safer and smoother workflow, especially when working with robotic control or computationally intensive tasks.
 
@@ -49,6 +53,7 @@ Several design parameters have been set up to allow user interaction:
 
 ### Canvas Parameters
 - **Height**: By default, the canvas height is set to 6mm (e.g., for plywood). You can adjust this parameter as needed.
+
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="CanvasGeometry01" width="500"/>
 
 
