@@ -6,7 +6,7 @@ This section elaborates on the function of the Grasshopper definitions.
 ## Structure of Grasshopper Definitions
 The Grasshopper definitions are divided into five main sections:
 
-<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_GrasshopperOverall.png" alt="drawing" width="700"/>
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_GrasshopperOverall.png" alt="drawing" width="700"/>
 
 
 ### **Section 1**: Design Parameters
