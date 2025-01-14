@@ -59,22 +59,12 @@ Several design parameters have been set up to allow user interaction:
    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="CanvasGeometry02" width="500"/>
 
 
-### End Effector 
-The **offset from the end-effector** refers to the height of the pen or sharpie relative to the robot's end-effector. Adjust this parameter to see its impact in the Rhino/Grasshopper environment.
-
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_EndEffectorDesignParameter.gif" alt="EndEffectorDesignParameter" width="500"/>
-
-### Reference Images
-- [Exercise A](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/GrasshopperFiles/GH_UR_RoboticAssistedSketchingWithImageSampler.gh): Uses an image sampler to extract brightness values from a reference image. Follow this [video tutorial](https://www.youtube.com/watch?v=lzEvzS_YEc0) to learn how to replace the image with one of your choice.
-- [Exercise B](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/GrasshopperFiles/GH_UR_RoboticAssistedSketchingWithRooster_Basic.gh): Uses the Rooster plugin to vectorize raster images. Detailed steps for replacing the image are outlined in the exercise.
-
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_RasteriseWithRooster.png" alt="Rooster" width="500"/>
-
 ## Visualization Section
 | Purpose | Description | Link / URL / Image / Gif |
 |----------|----------|----------|
-| Alert system   | Robots have physical and operational limitations. On the other hand, UR robots have a file size limitations, which can restrict the number of targets that can be sent to the robot in a single operation. To overcome the file size limitation, you can use FTP with FileZilla to transfer the robot's target files. For a step-by-step guide, refer to [this video](https://www.youtube.com/watch?v=reSI5YjHkCU) on installing and using FileZilla. We also embedded a visualization algorithm in the Grasshopper definition to inform you when these limitations are triggered  |    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_TooMuchTargets.gif" alt="drawing" width="500"/>|
-| Visualize Robot Motion    | The visualization tool in Grasshopper allows users to simulate the robot's trajectory. Click **"Visualize Robot Trajectories"** to enable this feature. It is strongly recommended to simulate the movement before sending commands to the physical robot. | <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Images/IMG_ActivateAnimation.png" alt="Animation" width="500"/>|
+| Alert system   | Robots have physical and operational limitations. On the other hand, UR robots have a file size limitations, which can restrict the number of targets that can be sent to the robot in a single operation. To overcome the file size limitation, you can use FTP with FileZilla to transfer the robot's target files. For a step-by-step guide, refer to [this video](https://www.youtube.com/watch?v=reSI5YjHkCU) on installing and using FileZilla. We also embedded a visualization algorithm in the Grasshopper definition to inform you when these limitations are triggered  |    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticMoreThan2000Targets.gif" alt="drawing" width="500"/>|
+| Alert system   | Robots inherently have spatial limitations, one of which is kinematic singularities. To address this, our developed system visually highlights such issues by displaying a red mesh whenever the robotic system encounters a problem  |    <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticErrorVisualisation.gif" alt="drawing" width="500"/>|
+| Visualize Robot Motion    | The visualization tool in Grasshopper allows users to simulate the robot's trajectory. Click **"Visualize Robot Trajectories"** to enable this feature. It is strongly recommended to simulate the movement before sending commands to the physical robot. | <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Videos/Vid_RoboticMotion_Linishing.gif" alt="Animation" width="500"/>|
 
 
 
