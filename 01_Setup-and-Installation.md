@@ -43,7 +43,7 @@
   - Example metal pieces
   - End effector - [Robotiq Sanding Kit](https://robotiq.com/products/sanding-kit)
 
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_RobotSetup.jpg" alt="Download Universal Robot" title="Download Universal Robot" width="300">
+      <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_RobotSetup.jpg" alt="Download Universal Robot" title="Download Universal Robot" width="600">
 
 > **Notes**: Given the limited storage capacity on GitHub, high-complexity geometries such as UR's [teach pendant](https://www.universal-robots.com/download/mechanical-e-series/teach-pendant/standard-teach-pendant-e-series-step-file/) and [control box](https://www.universal-robots.com/download/mechanical-e-series/control-box/control-box-step-file-cb51-e-series/) have been omitted from the .3dm file. Be aware that incorporating complex geometries may require significant computational power, which could reduce the efficiency of your workflow.
 
