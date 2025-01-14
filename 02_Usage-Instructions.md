@@ -10,7 +10,7 @@ The Grasshopper definitions are divided into five main sections:
 
 
 ### **Section 1**: Design Parameters
-This section sets up design parameters related to the robotic system, specifically for the Universal Robot. It includes configuration of the **end-effector**, which is the tool or device attached to the robot's arm used for performing tasks (e.g., a pen or sharpie for sketching).
+This section sets up design parameters related to the robotic system, specifically for the Universal Robot. It includes configuration of the **end-effector**, which is the tool or device attached to the robot's arm used for performing tasks (e.g., Robotiq sanding kits).
 
 ### **Section 2**: Task Planning
 Here, you define the tasks you want the robot to perform. This involves converting task sequences into a series of target planes.
