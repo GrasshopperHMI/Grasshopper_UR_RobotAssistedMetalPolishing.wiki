@@ -38,7 +38,7 @@
 4. Once you get a response from the `ping`, you are ready to send a program to the robot.
 
 ## Environment
-- The environment file should contain the following items
+- The [environment file](https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/RhinoFiles/Environment_RobotWorkcell_Simple.3dm) should contain the following items
   - Robot Workcell
   - Example metal pieces
   - End effector - [Robotiq Sanding Kit](https://robotiq.com/products/sanding-kit)
