@@ -6,7 +6,7 @@ This section elaborates on the function of the Grasshopper definitions.
 ## Structure of Grasshopper Definitions
 The Grasshopper definitions are divided into five main sections:
 
-<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing/blob/main/Assets/Images/IMG_GrasshopperOverall.png" alt="drawing" width="700"/>
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Vid_ExplainingScript.gif" alt="drawing" width="700"/>
 
 
 ### **Section 1**: Design Parameters
@@ -50,14 +50,14 @@ This ensures a safer and smoother workflow, especially when working with robotic
 Several design parameters have been set up to allow user interaction:
 
 ### Canvas Parameters
-- **Height**: By default, the canvas height is set to 6mm (e.g., for plywood). You can adjust this parameter as needed.
+- **Resolution Across the Working Surface**: You can adjust this parameter as needed to have a greater coverage. However, this means the robotic routine would take a longer time to complete. This parameter is similar across all the grasshopper definitions embedded within this repo.  
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Assets/Videos/Vid_RoboticLinishing_ResolutionAcrossSurface.gif" alt="AcrossSurface" width="500"/>  
 
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry.gif" alt="CanvasGeometry01" width="500"/>
+- **Offset Plane**: Once the robotic arm completed the path, it be temporary lifted then moved to the next path. 
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Vid_RoboticLinishing_OffsetPlane.gif" alt="OffsetPlane" width="500"/>  
 
-
-- **Size**: The canvas size is dictated by the aluminum extrusion, referenced from the Rhino geometry. Moving the aluminium extrusion in Rhino adjusts the canvas size.
-   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedSketching/blob/main/Assets/Videos/Vid_CanvasGeometry02.gif" alt="CanvasGeometry02" width="500"/>
-
+- **Offset From Starting or Ending of Routine**: Before the robotic arm reaches the first target point, it positions itself slightly offset or above the target point. This approach makes it easier for the robot to enter or exit the routine smoothly, without any unpredictable movements.  
+   <img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Vid_RoboticLinishing_OffsetFromStartOrEndofRoutine.gif" alt="OffsetPlaneFromTargets" width="500"/>  
 
 ## Visualization Section
 | Purpose | Description | Link / URL / Image / Gif |
