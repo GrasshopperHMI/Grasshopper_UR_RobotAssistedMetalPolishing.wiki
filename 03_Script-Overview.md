@@ -33,7 +33,7 @@ The general computational logic for robotic sketching involves the following ste
 ## Assigning Tool Center Point (TCP)
 The tool center point (TCP) is referred to the exact point in space where the cobot's tool interacts with its environment. This point is typically defined relative to the end effector of the robotic arm. In most robotic fabrication routines, the TCP remains constant throughout the process, ensuring consistent tool paths and repeatability. However, working on complex geometries with nooks and crannies, or seams along metal pieces, require dynamic adjustment of the TCP. By modifying the TCP's location, the robot can adapt its tool's interaction point to reach these hard-to-access areas effectively, without compromising the overall trajectory or risking collisions.  
 
-<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Vid_RoboticPolishingComputationalLogic.gif" alt="TCP" width="500"/>  
+<img src="https://github.com/LoyWeiWin/Grasshopper_UR_RobotAssistedMetalPolishing_Documentation/blob/main/Assets/Videos/Vid_RoboticPolishingComputationalLogic.gif" alt="TCP" width="700"/>  
 
 In our Robotic Polishing - Grasshopper definition, we dynamically assign the TCP locations allows the robot to navigate the workcell safely and efficiently, avoiding unintended collisions with surrounding elements.
 
